@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partition Museum AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <button class="new-chat" onclick="newChat()">+ New Chat</button>
+
+        <div id="chat-list" class="chat-list"></div>
+
+    </div>
+
+    <!-- MAIN CHAT -->
+    <div class="main">
+
+        <!-- HEADER -->
+        <div class="chat-header">
+            <div class="header-left">
+                <img src="logo.png" class="logo">
+                <h1>Partition Museum AI</h1>
+            </div>
+            <button class="history-btn" onclick="openHistory()">
+    <i class="fas fa-history"></i>
+</button>
+        </div>
+
+        <!-- CHAT -->
+        <div id="chat-window" class="chat-window"></div>
+
+        <!-- INPUT -->
+        <div class="chat-inputurator">
+            <input id="user-input" placeholder="Ask anything..." onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
